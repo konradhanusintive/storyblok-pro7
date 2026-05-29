@@ -1,0 +1,1 @@
+# storyblok-pro7
